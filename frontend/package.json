@@ -24,5 +24,10 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
     "vite": "^8.4.3"
+  },
+  "overrides": {
+    "ethers": {
+      "ws": "8.23.0"
+    }
   }
 }
