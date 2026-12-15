@@ -1,4 +1,3 @@
-
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.24;
 
@@ -7,9 +6,7 @@ import {SkinNFT} from "../src/SkinNFT.sol";
 import {Marketplace} from "../src/Marketplace.sol";
 
 contract Deploy is Script {
-
     function run() external {
-
         vm.startBroadcast();
 
         SkinNFT nft = new SkinNFT();
